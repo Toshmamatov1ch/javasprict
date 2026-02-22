@@ -1,8 +1,8 @@
 //  1) Ikki sonni qo‘shish  2ta son kiriting  va yig'indisni chiqaring.
 
-// let a = 21;
+// let a = +prompt("Enter first number:");
 
-// let b = 20;
+// let b = +prompt("Enter second number");
 
 // let c = a + b;
 
@@ -12,33 +12,33 @@
 
 // 2 masala ikki soni ayring  Birinchi sondan ikkinchi sonni ayring.
 
-// let a = 20;
+// let a = +prompt("Enter first number.");
 
-// let b = 10;
+// let b = +prompt("Enter second number.");
 
 // let c = a - b;
 
-// console.log(c);
+// console.log("Result: ", c);
 
 // ====================================================================================
 
 //  3 masal Ko'paytiring  2 ta sonni ko'paytring.
 
-// let a = 15;
+// let a = +prompt("Enter first number:");
 
-// let b = 10;
+// let b = +prompt("Enter second number:");
 
 // let c = a * b;
 
-// console.log(c);
+// console.log("Result: ", c);
 
 // =====================================================================================
 
 //  4 masala Bo'lish Birnchi sonni ikkinchi songa  bo'ling
 
-// let a = 30;
+// let a = +prompt("Enter first number");
 
-// let b = 10;
+// let b = +prompt("Enter second number");
 
 // let c = a / b;
 
@@ -48,22 +48,26 @@
 
 //  5 masala  to'rt amaal Bitta son uchun to'ta amal bajarish
 
-// let a = 30;
+// let num1 = +prompt("enter num1: ");
+// let num2 = +prompt("enter num2: ");
 
-// let b = 15;
+// let res1 = num1 + num2;
+// let res2 = num1 - num2;
+// let res3 = num1 * num2;
+// let res4 = num1 / num2;
 
-// console.log("Qo'shish:", a + b);
-// console.log("Ayrish:", a - b);
-// console.log("Ko'paytirish:", a * b);
-// console.log("Bo'lish:", a / b);
+// console.log(num1, ` + `, num2, ` = `, res1);
+// console.log(num1, ` - `, num2, ` = `, res2);
+// console.log(num1, ` * `, num2, ` = `, res3);
+// console.log(num1, ` / `, num2, ` = `, res4);
 
 // >==================================================================================
 
 //  6 masala   Kvadrat topish Bitta soning kvadratni toping.
 
-// let son = 8;
+// let son = +prompt("Enter number:");
 
-// let kvadrat = son ** 2;
+// let kvadrat = son * son;
 
 // console.log("Sonning kvadradi:", kvadrat);
 
@@ -71,29 +75,27 @@
 
 //  7  masala  Kubni topish Bita sonining kubni toping
 
-// let son = 8;
+// let son = +prompt("Enter number:");
 
-// let kvadrat = son ** 3;
+// let kvadrat = son * 3;
 
 // console.log("Sonning kubi:", kvadrat);
 
 //  8 masala Kvadrat primetri Kvadart tomoni berilgan. Primetni toping.
 
-// let a = 10;
+// let a = +prompt("Enter number: ");
 
-// let c = 4 * a;  // Formulasi P = 4 * a
+// let c = 4 * a; // Formulasi P = 4 * a
 
 // console.log("Kvadrat Primetri: ", c, "cm");
 
 // >=====================================================================================
 
-//  9 masala  Kvadrat yuzasi Kvadrat yuzasni toping. Formulasi S = a * b;
+//  9 masala  Kvadrat yuzasi Kvadrat yuzasni toping. Formulasi S = a * a;
 
-// let a = 12;
+// let a = +prompt("Enter number:");
 
-// let b = 12;
-
-// let c = (S = a * b);
+// let c = (S = a * a);
 
 // console.log("Kvadart yuzasi:", c);
 
@@ -101,9 +103,9 @@
 
 // 10 masala  To'g'ro to'tburchak  primetrni  a va b berilgan. Peremetrni toping
 
-// let a = 5;
+// let a = +prompt("Enter first number");
 
-// let b = 3;
+// let b = +prompt("Enter second number");
 
 // let c = 2 * (a + b);
 
@@ -113,9 +115,9 @@
 
 //  11 masala  To‘g‘ri to‘rtburchak yuzasi  a va b berilgan. Yuzasini toping.
 
-// let a = 6;
+// let a = +prompt("Enter first number: ");
 
-// let b = 4;
+// let b = +prompt("Enter second number: ");
 
 // let c = (S = a * b);
 
@@ -125,9 +127,8 @@
 
 //  12 masala  Tezlikni topish  Masofa va vaqt berilgan. Tezlikni toping
 
-// let s = 20;
-
-// let t = 2;
+// let s = +prompt("Enter fiirst number: ");
+// let t = +prompt("Enter second number:");
 
 // let c = (v = s / t);
 
@@ -137,9 +138,9 @@
 
 //  13 masala  Vaqtni topish Masofa va tezlik berilgan. Vaqtni toping
 
-// let s = 15;
+// let s = +prompt("Enter fiirst number: ");
 
-// let v = 5;
+// let v = +prompt("Enter second number:");
 
 // let t1 = (t = s / v);
 
@@ -147,11 +148,11 @@
 
 // >=======================================================================================
 
-//  14 masala
+//  14 masala   Masofani topish   Tezlik va vaqt berilgan. Masofani toping.
 
-// let t = 15;
+// let t = +prompt("Enter fiirst number: ");
 
-// let v = 5;
+// let v = +prompt("Enter second number: ");
 
 // let t1 = (s = v * t);
 
@@ -161,9 +162,9 @@
 
 // 15 masala  O‘rtacha qiymat (2 ta son)  2 ta sonning o‘rtacha qiymatini toping.
 
-// let a = 33;
+// let a = +prompt("Enter fiirst number: ");
 
-// let b = 95;
+// let b = +prompt("Enter second number: ");
 
 // let c = (M = (a + b) / 2);
 
@@ -173,11 +174,11 @@
 
 // 16 masla    O‘rtacha qiymat (3 ta son) 3 ta sonning o‘rtacha qiymatini toping.
 
-// let a = 33;
+// let a = +prompt("Enter fiirst number: ");
 
-// let b = 95;
+// let b = +prompt("Enter second number: ");
 
-// let d = 60;
+// let d = +prompt("Enter three number: ");
 
 // let c = (M = (a + b + d) / 2);
 
@@ -187,40 +188,36 @@
 
 // 17 masala Yoshni hisoblash  Tug‘ilgan yil orqali yoshni toping.
 
-// let Current = 2026;
+// let birth = +prompt("Ener hours:");
 
-// let birth = 2005;
-
-// let age = Current - birth;
-
-// console.log("My current age:", age, "age");
+// console.log("My current age:", 2026 - birth, "age");
 
 // >====================================================================================
 
 // 18 masala   Soatni minutga aylantirish Soat berilgan. Minutga aylantiring.
 
-// let time = 24;
+// let time = +prompt("Enter time:");
 
 // let c = time * 60;
 
-// console.log("24 soat shu daqiqaga teng:", c, "minut");
+// console.log("Kiritlgan shu soat shu daqiqaga teng:", c, "minut");
 
 // >======================================================================================
 
 // 19 masala  Minutni sekundga aylantirish Minut berilgan. Sekundga aylantiring
 
-// let minute = 1140;
+// let minute = +prompt("Enter minutes: ");
 
 // let c = minute * 60;
 
-// console.log("1140 daqiqa shu secundga  teng:", c, "minut");
+// console.log("Kiritilgan shu daqiqa shu secundga  teng:", c, "minut");
 
 // >================================================================================================
 
 // 20 masala   Pulni bo‘lish  Pul summasi va odamlar soni berilgan. Har biriga qancha tushishini toping.
 
-// let totalMoney = 4500000;
-// let peopleCount = 3;
+// let totalMoney = +prompt("Amount of money");
+// let peopleCount = +prompt("Number of people:");
 
 // let share = totalMoney / peopleCount;
 
